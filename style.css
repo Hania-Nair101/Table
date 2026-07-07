@@ -1,0 +1,39 @@
+.image{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPHq27BFsu6SBSm89rGXoyPqqGJtXw16zHvEi0LKb3A275bIvYez1IJWQA&s=10);
+}
+div table{
+    cursor: pointer;
+    box-shadow: 5px 5px plum;
+    border: 2px solid black;
+    background-image: url(https://wallpapercave.com/wp/wp12756615.jpg);
+    background-position: center;
+    width: 800px;
+    height: 500px;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 0 auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    cell-spacing: 0px;
+}
+.even{
+ color: #894d90;
+ 
+}
+.odd{
+color: #2a2445;
+
+}
+.odd:hover{
+    transition: 2s;
+transform: scaleY(1.1);
+background-color: #CE93D8;
+}
+.even:hover{
+    transition: 2s;
+    transform: scaleX(1.2);
+}
+h1{
+    text-align: center;
+    text-shadow: 3px 2px plum; 
+    color: purple;
+}
